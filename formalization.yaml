@@ -39,7 +39,7 @@ sources:
 related_formalizations:
   - id: "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean"
     relationship: "builds-on"
-    note: "openai/math (commit 0a7d702): `OAI.NumberTheory.ABC.abc.variants.lt_constant_mul`, the abc theorem in constant form. Its import closure (505 files under OAI/, Apache-2.0) is copied verbatim and built from source; OAI/SHA256SUMS lists the files."
+    note: "openai/math (commit 0a7d702): `OAI.NumberTheory.ABC.abc.variants.lt_constant_mul`, the abc theorem in constant form. Its import closure (507 files under OAI/, Apache-2.0) is copied with the Mathlib-rename changes listed in OAI/PATCHES.md and built from source; OAI/SHA256SUMS lists the files."
   - id: "https://github.com/synsis/CanonLeanBridge"
     relationship: "builds-on"
     note: "The list and finiteness helpers of Derivations.lean are adapted from `proofs/Erdos373_MaxPrimeFac_PaperLib/Bridge_Erdos373_MaxPrimeFac.lean` (Apache-2.0)."
@@ -47,7 +47,7 @@ related_formalizations:
     relationship: "other"
     note: "formal-conjectures (commit 599cfdf): `Erdos373.erdos_373`, with the set `Erdos373.S`. The compared theorem and the set are copied verbatim from this file."
 status:
-  scope: "Erdős Problem 373 (`Erdos373.erdos_373`), with no hypothesis. The abc input is the abc theorem of openai/math at commit 0a7d702; its import closure is copied verbatim under OAI/ and built from source."
+  scope: "Erdős Problem 373 (`Erdos373.erdos_373`), with no hypothesis. The abc input is the abc theorem of openai/math at commit 0a7d702; its import closure is copied under OAI/, with the changes listed in OAI/PATCHES.md, and built from source."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -69,11 +69,11 @@ automation:
       models:
         - "claude-opus-5-5"
       framework: "Claude Code"
-      tool_setup: "The proofs and the Lean development were written by AI systems (Claude models, Anthropic; the port to Lean v4.34.1 with Codex, OpenAI) in a research process run by CRX."
+      tool_setup: "The proofs and the Lean development were written by AI systems (Claude models, Anthropic; the ports to Lean v4.34.1 with Codex, OpenAI, and to Lean v4.35.0-rc2 with Claude) in a research process run by CRX."
   notes: "No human mathematician has yet checked the proofs."
 fidelity:
   divergences: "None: the statement is formal-conjectures `Erdos373.erdos_373`, verbatim, with the set `Erdos373.S` verbatim."
 review:
   status: "agent-reviewed"
-  notes: "Lean build of the same derivation, in a combined development, on Lean v4.34.1 with Mathlib d13f23b7 against openai/math at commit 0a7d702; axiom check of the theorem (propext, Classical.choice, Quot.sound). This package cuts that development to Erdős Problem 373; Palomar's Comparator check builds it. No human referee has reviewed the proofs."
+  notes: "CRX Lean build of the derivation against the openai/math files at commit 0a7d702 (built here on Lean v4.35.0-rc2, Mathlib 0653561), 12 Dec 2026: the theorem depends only on propext, Classical.choice and Quot.sound. This package adds the Lean module headers and vendors the openai/math import closure under OAI/, with the Mathlib-rename changes listed in OAI/PATCHES.md. Palomar's Comparator check follows submission. No human referee has reviewed the proofs."
 acknowledgements: "Research process run by CRX (https://crxfx.com)."
