@@ -10,6 +10,8 @@ Lean-checked proof, unconditional since OpenAI's abc release on 12 Dec 2026; the
 
 **Build.** Lean v4.34.1, Mathlib `d13f23b7`: `lake exe cache get && lake build`.
 
+**Checks.** CRX Lean build and axiom check, 12 Dec 2026, also on the Palomar submission (branch `palomar-v2`, commit `1116a2d`: Lean v4.35.0-rc2, Mathlib `0653561`, Mathlib-rename edits listed in `OAI/PATCHES.md`). The label `agent-reviewed` in its Palomar metadata covers these checks; no separate AI review is on record. No human mathematician has checked the proof.
+
 **License.** Apache-2.0 (`LICENSE`). Definitions and statements copied from formal-conjectures (Google DeepMind) are under its Apache-2.0 licence.
 
 Max Guillabert (CRX), 12 December 2026.
