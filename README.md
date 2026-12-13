@@ -1,6 +1,6 @@
 # Erdős Problem #373: Lean 4 proof
 
-Lean-checked proof, unconditional since OpenAI's abc release on 12 Dec 2026; the Lean build against openai/math passes with standard axioms.
+Unconditional Lean proof: the abc input is a theorem of openai/math (release of 12 Dec 2026), and the Lean build passes with standard axioms. Palomar entry [PALOMAR-2026-12-10-000029](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000029) (markprizmic1-source/erdos373-abc-lean) proves the same statement with the abc conjecture as a hypothesis.
 
 **Result.** `Challenge.lean` states, and `Solution.lean` proves, Erdős Problem 373 in its formal-conjectures form (`Erdos373.erdos_373`, commit 599cfdf): the equation n! = a₁! ⋯ aₖ! with n − 1 > a₁ ≥ ⋯ ≥ aₖ ≥ 2 has only finitely many solutions. Axioms: propext, Classical.choice, Quot.sound.
 

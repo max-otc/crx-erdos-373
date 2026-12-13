@@ -46,6 +46,9 @@ related_formalizations:
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/ErdosProblems/373.lean"
     relationship: "other"
     note: "formal-conjectures (commit 599cfdf): `Erdos373.erdos_373`, with the set `Erdos373.S`. The compared theorem and the set are copied verbatim from this file."
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000029"
+    relationship: "other"
+    note: "Palomar entry PALOMAR-2026-12-10-000029 (markprizmic1-source/erdos373-abc-lean): the same statement, Erdos373.erdos_373, with the abc conjecture as a hypothesis. This repository uses the abc theorem of openai/math, with no hypothesis."
 status:
   scope: "Erdős Problem 373 (`Erdos373.erdos_373`), with no hypothesis. The abc input is the abc theorem of openai/math at commit 0a7d702; its import closure is copied under OAI/, with the changes listed in OAI/PATCHES.md, and built from source."
   sorry_count: 0
